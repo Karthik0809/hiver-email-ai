@@ -1,5 +1,7 @@
 # AI-suggested email replies + accuracy evaluation
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/hiver-email-ai)](https://www.versyka.com/model-retirements#badge)
+
 Built for Hiver's 100-minute open challenge. Given an incoming customer support
 email, this generates a suggested reply grounded in a dataset of past
 emails/replies, then scores how good that reply actually is — per response and
